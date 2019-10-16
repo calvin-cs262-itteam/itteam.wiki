@@ -1,1 +1,1 @@
-![Domain Model](https://files.slack.com/files-pri/TN5CVRA8H-FP9PKA8Q5/image.png)
+https://files.slack.com/files-pri/TN5CVRA8H-FP9PKA8Q5/image.png
