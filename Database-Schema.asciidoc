@@ -1,1 +1,1 @@
-https://files.slack.com/files-pri/TMZ262V7C-FP53A564A/download/database_schema_rough_draft.jpg
+![Database Schema](https://user-images.githubusercontent.com/55600027/67312159-d83fa200-f4ce-11e9-965a-6631543e614d.jpg)
