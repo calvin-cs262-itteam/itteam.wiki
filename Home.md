@@ -11,3 +11,6 @@ Supplemental Specifications:
 
 User Interface:
 * https://github.com/calvin-cs262-itteam/itteam/wiki/User-Interface
+
+SQL File with Queries and Dummy Data:
+* https://github.com/calvin-cs262-itteam/itteam/blob/master/src/assets/SEED.sql
