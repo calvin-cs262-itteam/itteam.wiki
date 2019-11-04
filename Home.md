@@ -6,3 +6,5 @@ Data Schema:
 Domain Model:
 * https://github.com/calvin-cs262-itteam/itteam/wiki/Domain-Model
 
+Supplemental Specifications:
+* https://github.com/calvin-cs262-itteam/itteam/wiki/Supplemental-Specifications
