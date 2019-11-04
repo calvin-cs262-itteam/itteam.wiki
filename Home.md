@@ -1,1 +1,6 @@
 Welcome to the itteam wiki!
+
+Data Schema:
+* https://github.com/calvin-cs262-itteam/itteam/wiki/Data-Schema
+
+
