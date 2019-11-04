@@ -8,3 +8,6 @@ Domain Model:
 
 Supplemental Specifications:
 * https://github.com/calvin-cs262-itteam/itteam/wiki/Supplemental-Specifications
+
+User Interface:
+* https://github.com/calvin-cs262-itteam/itteam/wiki/User-Interface
